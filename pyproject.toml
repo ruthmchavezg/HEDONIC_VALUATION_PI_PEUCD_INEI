@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "hedonic-valuation-pi-peucd-inei"
 version = "1.0.0"
-description = "Pipeline de Valoración Hedónica Inmobiliaria — PEU-CD / INEI"
+description = "Pipeline de valoración hedónica inmobiliaria para Lima Metropolitana — PEU-CD / INEI"
 requires-python = ">=3.11"
 dependencies = [
     "pandas>=2.0",
@@ -21,4 +21,3 @@ include = ["src*", "config*", "pipelines*"]
 
 [tool.setuptools.package-dir]
 "" = "."
-
