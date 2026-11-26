@@ -1,0 +1,11 @@
+﻿indicador,valor
+filas_nueva_base,6404
+columnas_originales,30
+coincidencias_exactas,6394
+registros_nuevos_modificados,10
+registros_con_4_indicadores,6303
+sin_4_indicadores,101
+distritos,43
+criterio_predominante,"moda de manzanas únicas INEI por distrito, códigos 1-5; código 0 excluido por interpretación no confirmada"
+indicador_delincuencia,conteo denuncias DATACRIM 2024 a 500 m del punto interior de cada manzana
+indicador_accesibilidad,"puntaje compuesto manzana 500 m, escala 0-10"

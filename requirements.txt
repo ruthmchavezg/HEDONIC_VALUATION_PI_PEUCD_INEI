@@ -1,18 +1,35 @@
+# --- Scraping y Resiliencia ---
 playwright==1.49.0
 playwright-stealth==1.0.6
 pydantic==2.10.3
 tenacity==9.0.0
-pandas==2.2.3
-pyarrow==18.1.0
-python-dotenv
-google-generativeai
-geopy
 beautifulsoup4
 curl_cffi
+
+# --- Procesamiento de Datos y Tablas ---
+pandas==2.2.3
+numpy>=1.26
+pyarrow==18.1.0
+openpyxl>=3.1
+
+# --- Geoespacial ---
+geopy
+geopandas>=1.0
+shapely>=2.0
+pyogrio>=0.9
+
+# --- NLP, OCR y Utilidades ---
+python-dotenv
+google-generativeai
+PyYAML
 setuptools
 opencv-python
 pytesseract
+
+# --- EDA, Visualización y Modelamiento ---
 matplotlib
 seaborn
-PyYAML
 scikit-learn
+
+# --- Opcional para EDA (solo usado en gráfico UpSet de etapa 93 / modo histórico) ---
+upsetplot

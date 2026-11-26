@@ -1,0 +1,17 @@
+﻿indicador,valor
+filas_enaho_original,1091
+filas_enaho_final,1091
+conglomerados_unicos,439
+conglomerados_coords_validas,439
+poligonos_inei,118389
+manzanas_con_4_indicadores,118389
+hogares_con_puntaje_500m,1091
+hogares_datacrim_500m,1091
+conglomerados_dentro_poligono,313
+conglomerados_proxy_hasta_500m,126
+conglomerados_sin_manzana,0
+geofabrik_estado,GEOFABRIK_COMPLETO
+geofabrik_capas,via:roads:OK:225095; parque:landuse:OK:8020; hospital:poi:OK:11; hospital:poi_a:OK:125; comisaria:poi:OK:89; comisaria:poi_a:OK:254
+escala_puntaje,0 a 10
+formula,10*SUMA(peso_i/(1+distancia_i/radio)); parque .35; hospital .25; comisaria .25; via .15
+advertencia,"Puntos ENAHO representan conglomerados, no direccion exacta de hogar"

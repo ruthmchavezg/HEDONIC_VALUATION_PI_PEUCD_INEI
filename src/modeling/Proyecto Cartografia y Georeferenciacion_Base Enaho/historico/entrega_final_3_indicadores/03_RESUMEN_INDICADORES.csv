@@ -1,0 +1,13 @@
+﻿indicador,valor
+registros_enaho,1091
+conglomerados,439
+manzanas_referencia,439
+registros_con_estrato,1091
+registros_con_accesibilidad,1091
+registros_con_delincuencia,1091
+radio_delincuencia_m,500
+fuente_delincuencia,DATACRIM 2024
+medida_delincuencia,conteo denuncias registradas a 500 m del punto interior de manzana
+medida_accesibilidad,"indice compuesto escala 0-10, referencia 500 m"
+medida_estrato,codigo original INEI 2020; codigo 0 sin etiqueta verificada
+limitacion,"coordenadas ENAHO corresponden a conglomerados, no domicilios"

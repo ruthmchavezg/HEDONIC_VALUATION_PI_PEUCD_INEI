@@ -1,0 +1,11 @@
+﻿indicador,valor
+registros_base,6812
+manzanas_vinculadas,3380
+registros_con_estrato,6688
+registros_con_accesibilidad,6688
+registros_con_delincuencia,6688
+radio_delincuencia_m,500
+fuente_delincuencia,DATACRIM 2024
+medida_delincuencia,conteo de denuncias registradas en 500m desde punto interior de manzana
+medida_accesibilidad,puntaje compuesto de referencia 500m en escala 0-10
+medida_estrato,codigo original INEI 2020: valor 0 sin etiqueta verificada

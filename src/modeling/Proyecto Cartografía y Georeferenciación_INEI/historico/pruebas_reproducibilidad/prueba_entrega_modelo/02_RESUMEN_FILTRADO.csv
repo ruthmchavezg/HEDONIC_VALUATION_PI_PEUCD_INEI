@@ -1,0 +1,14 @@
+﻿concepto,valor
+registros_entrada,6404
+registros_modelo_completos,6303
+registros_excluidos_por_indicadores_faltantes,101
+columnas_originales,30
+columnas_indicadores,4
+columnas_id,1
+columnas_entregable,35
+criterio_exclusion,solo valores faltantes en los 4 indicadores
+tratamiento_estrato_cero,conservado; interpretaciÃ³n pendiente
+faltantes_IND_ESTRATO,101
+faltantes_IND_ACCESIBILIDAD,101
+faltantes_IND_DELINCUENCIA,101
+faltantes_IND_ESTRATO_PREDOMINANTE_DISTRITO,0
